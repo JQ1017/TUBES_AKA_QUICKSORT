@@ -1,0 +1,41 @@
+<aside>
+  <div class="brand">
+    <div class="logo"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></div>
+    SortLab
+  </div>
+  <div class="pill-nav">Benchmark Quick Sort</div>
+
+  <div class="lbl">PENGATURAN DATA</div>
+  <label class="f" for="scen">Skenario data</label>
+  <select id="scen">
+    <option value="random">Acak</option>
+    <option value="sorted">Sudah terurut</option>
+    <option value="nearly">Hampir terurut (±1% ditukar)</option>
+    <option value="reversed">Terbalik</option>
+  </select>
+  <label class="f" for="by">Urutkan berdasarkan</label>
+  <select id="by">
+    <option value="date">Tanggal publikasi</option>
+    <option value="kw">Relevansi kata kunci</option>
+  </select>
+  <label class="f" for="kw">Kata kunci (mode relevansi)</label>
+  <input type="text" id="kw" value="pemerintah">
+
+  <div class="lbl">ALGORITMA</div>
+  <div class="chk">
+    <label><input type="checkbox" id="it" checked> Iteratif (stack eksplisit)</label>
+    <label><input type="checkbox" id="rec" checked> Rekursif</label>
+  </div>
+  <label class="f" for="pv">Pemilihan pivot</label>
+  <select id="pv">
+    <option value="last">Elemen terakhir (klasik)</option>
+    <option value="median3">Median-of-three</option>
+    <option value="random">Acak</option>
+  </select>
+  <label class="f" id="sizeLabel" for="sizes">Ukuran input (koma, maksimal mengikuti jumlah artikel dataset)</label>
+  <input type="text" id="sizes" value="10, 100, 500, 1000, 2000, 5000, 10000">
+
+  <button id="run">Jalankan Benchmark</button>
+  <button id="run30" class="secondary">Benchmark 30x (Rata-rata)</button>
+  <p class="note">Benchmark 30x menjalankan setiap algoritma sebanyak 30 kali untuk setiap ukuran input, lalu menampilkan rata-rata waktunya.</p>
+</aside>
